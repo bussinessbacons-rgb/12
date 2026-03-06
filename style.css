@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Libre+Baskerville&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Libre Baskerville', Georgia;
+    background-color: #0f0f0f;
+    color: #f5f5f5;
+    line-height: 1.7;
+}
+
+.site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: linear-gradient(90deg, #3a0000, #b30000);
+    color: #ffd166;
+    z-index: 1000;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+.header-content {
+    text-align: center;
+    padding: 30px 20px 10px 20px;
+}
+
+.magazine-title {
+    font-family: 'Cinzel', Georgia;
+    font-size: 48px;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.magazine-tagline {
+    font-style: italic;
+    font-size: 18px;
+    color: #ffe599;
+}
+
+.main-nav {
+    background: #111;
+}
+
+.main-nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 15px 0;
+}
+
+.main-nav li {
+    margin: 0 25px;
+}
+
+.main-nav a {
+    color: #ffd166;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.main-nav a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -4px;
+    left: 0;
+    background-color: #ffd166;
+    transition: width 0.3s;
+}
+
+.main-nav a:hover::after {
+    width: 100%;
+}
+
+.main-nav a:hover {
+    background: #ffd166;
+    color: #000;
+    transform: scale(1.05);
+}
+
+.main-content {
+    margin-top: 180px;
+    padding: 20px;
+}
+
+.content-frame {
+    width: 100%;
+    height: calc(100vh - 180px);
+    border: none;
+}
+
+.content-frame::-webkit-scrollbar {
+    width: 10px;
+}
+
+.content-frame::-webkit-scrollbar-track {
+    background: #111;
+}
+
+.content-frame::-webkit-scrollbar-thumb {
+    background: #ffd166;
+    border-radius: 5px;
+}
